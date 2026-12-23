@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 480 360" fill="none" stroke="#aa8357" stroke-width="1.05">
+ <defs>
+  <g id="leaf">
+   <path d="M0 0 69.28 40V-40ZM0 0 46.19 0 69.28 -40M46.19 0 69.28 40"/>
+  </g>
+  <g id="bloom">
+   <use xlink:href="#leaf"/><use xlink:href="#leaf" transform="rotate(60)"/><use xlink:href="#leaf" transform="rotate(120)"/><use xlink:href="#leaf" transform="rotate(180)"/><use xlink:href="#leaf" transform="rotate(240)"/><use xlink:href="#leaf" transform="rotate(300)"/>
+  </g>
+  <pattern id="field" width="138.56" height="240" patternUnits="userSpaceOnUse">
+    <use xlink:href="#bloom" x="0" y="0"/><use xlink:href="#bloom" x="138.56" y="0"/>
+    <use xlink:href="#bloom" x="69.28" y="120"/>
+    <use xlink:href="#bloom" x="0" y="240"/><use xlink:href="#bloom" x="138.56" y="240"/>
+    <path d="m0 0 23.1 40 46.18 0zM69.28 120l46.19 0 23.09-40zM69.28 120l-23.09 40 23.09 40z" fill="#b49363" stroke="none" opacity=".15"/>
+  </pattern>
+ </defs>
+ <rect x="0" y="0" width="480" height="360" fill="url(#field)" stroke="none"/>
+</svg>

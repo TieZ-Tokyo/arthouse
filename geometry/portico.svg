@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" fill="none" stroke="#92734c" viewBox="0 0 480 276" stroke-width=".92">
+ <defs>
+  <pattern id="slats" width="4.5" height="6" patternUnits="userSpaceOnUse"><path d="M0 0V6" stroke-width="1.4"/></pattern>
+  <pattern id="cut" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V4" stroke-width="1.05"/></pattern>
+  <linearGradient id="ochre" x1="0" x2="1" y1="1" y2="0"><stop stop-color="#bca17b"/><stop offset="1" stop-color="#e4d9c5"/></linearGradient>
+  <linearGradient id="plaster" x1="0" x2="1" y1="1" y2="0"><stop stop-color="#e2d8c3"/><stop offset="1" stop-color="#f8f3e9"/></linearGradient>
+ </defs>
+ <g opacity=".7">
+  <path d="M65 246V34H277V246M171 262V7M277 34L65 246M65 34L277 246M0 140H470M9 246H471M277 15V263M383 74V261" opacity=".6"/>
+  <circle cx="171" cy="140" r="106"/>
+  <circle cx="171" cy="140" r="116" stroke-dasharray="1.5 4"/>
+  <circle cx="277" cy="140" r="106" stroke-width="1.05"/>
+ </g>
+ <path d="M12 246A106 106 0 0 1 118 140V246Z" fill="url(#cut)" opacity=".83"/>
+ <circle cx="334" cy="82" r="34" fill="url(#ochre)" stroke="none"/>
+ <path d="M65 246L171 140l53 53-53 53Z" fill="url(#plaster)"/>
+ <path d="M171 246V108a53 53 0 0 1 106 0v138Z" fill="url(#slats)" stroke-width="1"/>
+ <path d="M171 246V140A106 106 0 0 1 277 34V246Z" fill="url(#plaster)" fill-opacity=".89"/>
+ <path d="M189 246V140A88 88 0 0 1 277 52M207 246V140a70 70 0 0 1 70-70M225 246V140a52 52 0 0 1 52-52M243 246V140a34 34 0 0 1 34-34" stroke-width=".85" opacity=".84"/>
+ <path d="M273 246V230H290V214H307V198H324V182H341V166H358V150H375V134H392V118H409V102H426V86H443V246Z" fill="#e3d5be" stroke="none"/>
+ <path d="M273 246V230H290V214H307V198H324V182H341V166H358V150H375V134H392V118H409V102H426V86H443V246" stroke-width="1.3"/>
+ <path d="M277 140a106 106 0 0 1 106 106H277Z" fill="#fffaf0" fill-opacity=".79"/>
+ <path d="M277 167a79 79 0 0 1 79 79H277Z" fill="url(#cut)"/>
+ <path d="M4 246H469M277 34l166 166M34 246l137-138V246M118 246V82M277 246H443V86M65 140H443" opacity=".88"/>
+ <g fill="#936e40" stroke="none"><circle cx="65" cy="140" r="2.5"/><circle cx="171" cy="34" r="2.5"/><circle cx="277" cy="34" r="2.5"/><circle cx="277" cy="140" r="2.5"/><circle cx="383" cy="140" r="2.5"/><circle cx="118" cy="246" r="2.5"/><circle cx="443" cy="86" r="2.5"/></g>
+</svg>
